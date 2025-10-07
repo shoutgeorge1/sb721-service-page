@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚨 URGENT: SB-721 Deadline Jan 1, 2026 - Dr. Balcony</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial Black', Arial, sans-serif;
+            line-height: 1.4;
+            color: #000;
+            background: #000;
+            overflow-x: hidden;
+        }
+        
+        /* Urgent Alert Bar */
+        .alert-bar {
+            background: #FF0000;
+            color: #fff;
+            text-align: center;
+            padding: 12px;
+            font-weight: 900;
+            font-size: 18px;
+            animation: blink 1s infinite;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+        }
+        
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0.7; }
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            10%, 30%, 50%, 70%, 90% { transform: translateX(-3px); }
+            20%, 40%, 60%, 80% { transform: translateX(3px); }
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(45deg, #FF0000, #FF4500, #FF0000);
+            color: #fff;
+            padding: 120px 20px 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="50" font-size="20" fill="rgba(255,255,255,0.1)">⚠️</text></svg>') repeat;
+            animation: move 20s linear infinite;
+        }
+        
+        @keyframes move {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(100px); }
+        }
+        
+        .hero h1 {
+            font-size: clamp(48px, 8vw, 96px);
+            font-weight: 900;
+            margin-bottom: 20px;
+            text-shadow: 4px 4px 0px #000;
+            animation: pulse 2s infinite;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero .subtitle {
+            font-size: clamp(24px, 4vw, 36px);
+            font-weight: 700;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 0px #000;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero .deadline {
+            background: #000;
+            color: #FF0000;
+            padding: 20px 40px;
+            border: 4px solid #FF0000;
+            border-radius: 10px;
+            font-size: clamp(20px, 3vw, 28px);
+            font-weight: 900;
+            margin: 30px auto;
+            max-width: 600px;
+            animation: shake 3s infinite;
+            position: relative;
+            z-index: 2;
+        }
+        
+        /* CTA Buttons */
+        .cta-container {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 40px 0;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .btn-urgent {
+            background: #FF0000;
+            color: #fff;
+            padding: 20px 40px;
+            border: none;
+            border-radius: 10px;
+            font-size: 24px;
+            font-weight: 900;
+            text-decoration: none;
+            display: inline-block;
+            animation: bounce 2s infinite;
+            box-shadow: 0 8px 0px #800000;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .btn-urgent:hover {
+            transform: translateY(4px);
+            box-shadow: 0 4px 0px #800000;
+            background: #CC0000;
+        }
+        
+        .btn-call {
+            background: #00FF00;
+            color: #000;
+            padding: 20px 40px;
+            border: none;
+            border-radius: 10px;
+            font-size: 24px;
+            font-weight: 900;
+            text-decoration: none;
+            display: inline-block;
+            animation: pulse 1.5s infinite;
+            box-shadow: 0 8px 0px #008000;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .btn-call:hover {
+            transform: translateY(4px);
+            box-shadow: 0 4px 0px #008000;
+            background: #00CC00;
+        }
+        
+        /* Stats Section */
+        .stats {
+            background: #000;
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .stat-item {
+            background: #FF0000;
+            padding: 30px 20px;
+            border-radius: 15px;
+            border: 3px solid #fff;
+            animation: pulse 3s infinite;
+        }
+        
+        .stat-number {
+            font-size: 48px;
+            font-weight: 900;
+            color: #fff;
+            text-shadow: 2px 2px 0px #000;
+        }
+        
+        .stat-label {
+            font-size: 18px;
+            font-weight: 700;
+            margin-top: 10px;
+            text-transform: uppercase;
+        }
+        
+        /* Urgency Section */
+        .urgency {
+            background: #FF0000;
+            color: #fff;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        
+        .urgency h2 {
+            font-size: clamp(36px, 6vw, 64px);
+            font-weight: 900;
+            margin-bottom: 30px;
+            text-shadow: 3px 3px 0px #000;
+            animation: shake 4s infinite;
+        }
+        
+        .urgency .warning {
+            background: #000;
+            color: #FF0000;
+            padding: 30px;
+            border: 5px solid #fff;
+            border-radius: 15px;
+            font-size: 24px;
+            font-weight: 700;
+            margin: 30px auto;
+            max-width: 800px;
+            animation: pulse 2s infinite;
+        }
+        
+        /* What Happens If You Don't */
+        .consequences {
+            background: #000;
+            color: #fff;
+            padding: 80px 20px;
+        }
+        
+        .consequences h2 {
+            font-size: clamp(36px, 6vw, 64px);
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 50px;
+            color: #FF0000;
+            text-shadow: 3px 3px 0px #000;
+        }
+        
+        .consequences-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .consequence-item {
+            background: #FF0000;
+            padding: 30px;
+            border-radius: 15px;
+            border: 3px solid #fff;
+            text-align: center;
+            animation: shake 5s infinite;
+        }
+        
+        .consequence-item h3 {
+            font-size: 24px;
+            font-weight: 900;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+        
+        .consequence-item p {
+            font-size: 18px;
+            font-weight: 700;
+        }
+        
+        /* Why Choose Us */
+        .why-us {
+            background: #00FF00;
+            color: #000;
+            padding: 80px 20px;
+        }
+        
+        .why-us h2 {
+            font-size: clamp(36px, 6vw, 64px);
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 50px;
+            text-shadow: 3px 3px 0px #fff;
+        }
+        
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .why-item {
+            background: #000;
+            color: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            border: 3px solid #00FF00;
+            text-align: center;
+            animation: pulse 4s infinite;
+        }
+        
+        .why-item h3 {
+            font-size: 24px;
+            font-weight: 900;
+            margin-bottom: 15px;
+            color: #00FF00;
+        }
+        
+        .why-item p {
+            font-size: 18px;
+            font-weight: 700;
+        }
+        
+        /* Final CTA */
+        .final-cta {
+            background: linear-gradient(45deg, #FF0000, #000, #FF0000);
+            color: #fff;
+            padding: 100px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .final-cta::before {
+            content: '🚨';
+            position: absolute;
+            font-size: 200px;
+            opacity: 0.1;
+            animation: rotate 10s linear infinite;
+        }
+        
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .final-cta h2 {
+            font-size: clamp(48px, 8vw, 96px);
+            font-weight: 900;
+            margin-bottom: 30px;
+            text-shadow: 4px 4px 0px #000;
+            animation: shake 3s infinite;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .final-cta p {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 0px #000;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .final-cta-buttons {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+            position: relative;
+            z-index: 2;
+        }
+        
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 100px 10px 60px;
+            }
+            
+            .cta-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn-urgent, .btn-call {
+                width: 100%;
+                max-width: 400px;
+                font-size: 20px;
+                padding: 15px 30px;
+            }
+            
+            .final-cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Urgent Alert Bar -->
+<div class="alert-bar">
+    🚨 DEADLINE: JANUARY 1, 2026 - DON'T WAIT! 🚨
+</div>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>SB-721 INSPECTION</h1>
+    <div class="subtitle">MANDATORY BY LAW</div>
+    <div class="deadline">
+        ⚠️ DEADLINE: JANUARY 1, 2026 ⚠️
+    </div>
+    <p style="font-size: 24px; font-weight: 700; margin-bottom: 30px; text-shadow: 2px 2px 0px #000;">
+        DON'T RISK $10,000+ FINES & LIABILITY!
+    </p>
+    
+    <div class="cta-container">
+        <a href="tel:+18053128508" class="btn-urgent">
+            📞 CALL NOW: (805) 312-8508
+        </a>
+        <a href="mailto:info@drbalcony.com" class="btn-call">
+            ✉️ GET FREE QUOTE
+        </a>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats">
+    <h2 style="font-size: 48px; font-weight: 900; margin-bottom: 50px; color: #FF0000; text-shadow: 3px 3px 0px #000;">
+        WHY PROPERTY OWNERS CHOOSE US
+    </h2>
+    <div class="stats-grid">
+        <div class="stat-item">
+            <div class="stat-number">4,000+</div>
+            <div class="stat-label">Inspections Done</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Compliance Rate</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">24hr</div>
+            <div class="stat-label">Response Time</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">20%</div>
+            <div class="stat-label">Price Beat Guarantee</div>
+        </div>
+    </div>
+</section>
+
+<!-- Urgency Section -->
+<section class="urgency">
+    <h2>⚠️ WHAT HAPPENS IF YOU DON'T COMPLY? ⚠️</h2>
+    <div class="warning">
+        <strong>FINES UP TO $10,000+ PER VIOLATION</strong><br>
+        <strong>LIABILITY FOR ACCIDENTS</strong><br>
+        <strong>INABILITY TO SELL/REFINANCE</strong><br>
+        <strong>EMERGENCY REPAIR COSTS</strong>
+    </div>
+    <div class="cta-container">
+        <a href="tel:+18053128508" class="btn-urgent">
+            🚨 AVOID FINES - CALL NOW
+        </a>
+    </div>
+</section>
+
+<!-- What Happens If You Don't -->
+<section class="consequences">
+    <h2>DON'T LET THIS HAPPEN TO YOU</h2>
+    <div class="consequences-grid">
+        <div class="consequence-item">
+            <h3>💰 MASSIVE FINES</h3>
+            <p>$10,000+ per violation, per day until fixed</p>
+        </div>
+        <div class="consequence-item">
+            <h3>⚖️ LEGAL LIABILITY</h3>
+            <p>You're responsible if someone gets hurt</p>
+        </div>
+        <div class="consequence-item">
+            <h3>🏠 CAN'T SELL</h3>
+            <p>Buyers won't close without compliance</p>
+        </div>
+        <div class="consequence-item">
+            <h3>💸 EMERGENCY COSTS</h3>
+            <p>Rush repairs cost 3x more than planned</p>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="why-us">
+    <h2>WHY DR. BALCONY IS YOUR BEST CHOICE</h2>
+    <div class="why-grid">
+        <div class="why-item">
+            <h3>⚡ LIGHTNING FAST</h3>
+            <p>24-hour response, same-week scheduling</p>
+        </div>
+        <div class="why-item">
+            <h3>🎯 EXPERT TEAM</h3>
+            <p>Licensed engineers with 4,000+ inspections</p>
+        </div>
+        <div class="why-item">
+            <h3>💰 MONEY BACK</h3>
+            <p>20% price beat guarantee - guaranteed!</p>
+        </div>
+        <div class="why-item">
+            <h3>📋 COMPLIANCE READY</h3>
+            <p>Reports that satisfy all requirements</p>
+        </div>
+    </div>
+</section>
+
+<!-- Final CTA -->
+<section class="final-cta">
+    <h2>DON'T WAIT - ACT NOW!</h2>
+    <p>Every day you wait is a day closer to the deadline and higher costs!</p>
+    
+    <div class="final-cta-buttons">
+        <a href="tel:+18053128508" class="btn-urgent">
+            📞 CALL: (805) 312-8508
+        </a>
+        <a href="mailto:info@drbalcony.com" class="btn-call">
+            ✉️ EMAIL: info@drbalcony.com
+        </a>
+    </div>
+    
+    <div style="margin-top: 40px; font-size: 20px; font-weight: 700; text-shadow: 2px 2px 0px #000;">
+        <strong>FREE CONSULTATION • SAME-DAY RESPONSE • 20% PRICE BEAT GUARANTEE</strong>
+    </div>
+</section>
+
+<script>
+// Add more urgency with countdown
+function updateCountdown() {
+    const deadline = new Date('2026-01-01T00:00:00').getTime();
+    const now = new Date().getTime();
+    const timeLeft = deadline - now;
+    
+    const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+    
+    if (timeLeft > 0) {
+        const countdownElements = document.querySelectorAll('.deadline');
+        countdownElements.forEach(el => {
+            el.innerHTML = `⚠️ ONLY ${days} DAYS, ${hours} HOURS LEFT! ⚠️`;
+        });
+    }
+}
+
+// Update countdown every minute
+setInterval(updateCountdown, 60000);
+updateCountdown();
+
+// Add click tracking for CTAs
+document.querySelectorAll('a[href^="tel:"], a[href^="mailto:"]').forEach(link => {
+    link.addEventListener('click', function() {
+        // Track conversion
+        console.log('CTA clicked:', this.href);
+    });
+});
+
+// Add urgency with random shaking
+setInterval(() => {
+    const urgentElements = document.querySelectorAll('.btn-urgent, .deadline, .alert-bar');
+    urgentElements.forEach(el => {
+        el.style.animation = 'shake 0.5s ease-in-out';
+        setTimeout(() => {
+            el.style.animation = '';
+        }, 500);
+    });
+}, 10000); // Shake every 10 seconds
+</script>
+
+</body>
+</html>

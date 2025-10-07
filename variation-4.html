@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OFFICIAL NOTICE: SB-721 Compliance Required | California Building Safety</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.4;
+            color: #000;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .document {
+            max-width: 8.5in;
+            margin: 0 auto;
+            background: #fff;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+            padding: 1in;
+        }
+        
+        /* Official Header */
+        .official-header {
+            text-align: center;
+            border-bottom: 3px solid #000;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .state-seal {
+            width: 80px;
+            height: 80px;
+            background: #000;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        .state-title {
+            font-size: 24px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+        
+        .department {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        .subtitle {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        /* Notice Header */
+        .notice-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .notice-title {
+            font-size: 28px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            color: #c00;
+        }
+        
+        .notice-subtitle {
+            font-size: 18px;
+            font-weight: bold;
+            color: #c00;
+            margin-bottom: 20px;
+        }
+        
+        .notice-date {
+            font-size: 14px;
+            color: #666;
+            border: 1px solid #000;
+            padding: 5px 10px;
+            display: inline-block;
+        }
+        
+        /* Official Content */
+        .official-content {
+            margin-bottom: 30px;
+        }
+        
+        .content-section {
+            margin-bottom: 25px;
+        }
+        
+        .section-title {
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            color: #000;
+        }
+        
+        .content-text {
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .highlight-box {
+            background: #ffffcc;
+            border: 2px solid #000;
+            padding: 15px;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+        
+        .warning-box {
+            background: #ffcccc;
+            border: 3px solid #c00;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        .warning-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #c00;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+        
+        .warning-text {
+            font-size: 16px;
+            font-weight: bold;
+            color: #c00;
+        }
+        
+        /* Requirements Table */
+        .requirements-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 12px;
+        }
+        
+        .requirements-table th,
+        .requirements-table td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: left;
+        }
+        
+        .requirements-table th {
+            background: #f0f0f0;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        
+        .requirements-table .deadline {
+            background: #ffcccc;
+            font-weight: bold;
+            color: #c00;
+        }
+        
+        /* Compliance Checklist */
+        .checklist {
+            background: #f9f9f9;
+            border: 2px solid #000;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .checklist-title {
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            color: #000;
+        }
+        
+        .checklist-item {
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        
+        .checklist-item input[type="checkbox"] {
+            margin-right: 8px;
+        }
+        
+        /* Contact Information */
+        .contact-section {
+            background: #f0f0f0;
+            border: 2px solid #000;
+            padding: 20px;
+            margin: 30px 0;
+        }
+        
+        .contact-title {
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            color: #000;
+        }
+        
+        .contact-info {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        
+        .contact-info strong {
+            color: #c00;
+        }
+        
+        /* Official Footer */
+        .official-footer {
+            border-top: 2px solid #000;
+            padding-top: 20px;
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .footer-text {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 10px;
+        }
+        
+        .disclaimer {
+            font-size: 10px;
+            color: #999;
+            line-height: 1.4;
+            margin-top: 20px;
+            padding: 10px;
+            background: #f9f9f9;
+            border: 1px solid #ccc;
+        }
+        
+        /* Signature Section */
+        .signature-section {
+            margin: 30px 0;
+            text-align: right;
+        }
+        
+        .signature-line {
+            border-bottom: 1px solid #000;
+            width: 300px;
+            margin: 20px 0 5px auto;
+        }
+        
+        .signature-label {
+            font-size: 12px;
+            text-align: center;
+            margin-top: 5px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .document {
+                padding: 0.5in;
+            }
+            
+            .notice-title {
+                font-size: 24px;
+            }
+            
+            .requirements-table {
+                font-size: 10px;
+            }
+            
+            .requirements-table th,
+            .requirements-table td {
+                padding: 4px;
+            }
+        }
+        
+        /* Print Styles */
+        @media print {
+            body {
+                background: #fff;
+                padding: 0;
+            }
+            
+            .document {
+                box-shadow: none;
+                padding: 0.5in;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="document">
+    <!-- Official Header -->
+    <div class="official-header">
+        <div class="state-seal">CA</div>
+        <div class="state-title">State of California</div>
+        <div class="department">Department of Consumer Affairs</div>
+        <div class="subtitle">Structural Engineers Board</div>
+    </div>
+    
+    <!-- Notice Header -->
+    <div class="notice-header">
+        <div class="notice-title">Official Notice</div>
+        <div class="notice-subtitle">SB-721 Compliance Required</div>
+        <div class="notice-date">Date: December 2024</div>
+    </div>
+    
+    <!-- Official Content -->
+    <div class="official-content">
+        <div class="content-section">
+            <div class="section-title">To: All Multi-Family Property Owners</div>
+            <div class="content-text">
+                Pursuant to California Senate Bill 721 (SB-721), you are hereby notified that <strong>ALL multi-family residential properties with three (3) or more units</strong> must undergo mandatory safety inspections of exterior elevated elements (EEEs) by <strong>January 1, 2026</strong>.
+            </div>
+        </div>
+        
+        <div class="highlight-box">
+            <strong>MANDATORY COMPLIANCE DEADLINE: JANUARY 1, 2026</strong><br>
+            Failure to comply will result in civil penalties and potential liability exposure.
+        </div>
+        
+        <div class="content-section">
+            <div class="section-title">Required Inspections Include:</div>
+            <div class="content-text">
+                • Balconies, decks, and walkways elevated 6 feet or more above ground level<br>
+                • Stairways and railings with structural connections<br>
+                • All load-bearing elements and connections<br>
+                • Moisture damage assessment and structural integrity testing
+            </div>
+        </div>
+        
+        <div class="warning-box">
+            <div class="warning-title">⚠️ Important Notice ⚠️</div>
+            <div class="warning-text">
+                Properties found in non-compliance may face:<br>
+                • Civil penalties up to $10,000 per violation<br>
+                • Daily fines until compliance is achieved<br>
+                • Potential liability for accidents or injuries<br>
+                • Inability to sell or refinance property
+            </div>
+        </div>
+        
+        <!-- Requirements Table -->
+        <table class="requirements-table">
+            <thead>
+                <tr>
+                    <th>Property Type</th>
+                    <th>Inspection Deadline</th>
+                    <th>Frequency</th>
+                    <th>Required Inspector</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Multi-family (3+ units)</td>
+                    <td class="deadline">January 1, 2026</td>
+                    <td>Every 6 years</td>
+                    <td>Licensed Structural Engineer</td>
+                </tr>
+                <tr>
+                    <td>Condominiums</td>
+                    <td>January 1, 2025</td>
+                    <td>Every 9 years</td>
+                    <td>Licensed Architect/Engineer</td>
+                </tr>
+                <tr>
+                    <td>San Francisco Properties</td>
+                    <td>Varies by age</td>
+                    <td>Every 5 years</td>
+                    <td>Licensed Professional</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="content-section">
+            <div class="section-title">Compliance Checklist</div>
+            <div class="checklist">
+                <div class="checklist-title">Required Actions Before January 1, 2026:</div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check1">
+                    <label for="check1">Schedule inspection with licensed structural engineer</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check2">
+                    <label for="check2">Complete visual inspection of all exterior elevated elements</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check3">
+                    <label for="check3">Conduct moisture testing and structural analysis</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check4">
+                    <label for="check4">Obtain compliance certification report</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check5">
+                    <label for="check5">Complete any necessary repairs or maintenance</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check6">
+                    <label for="check6">Maintain inspection records for future compliance</label>
+                </div>
+            </div>
+        </div>
+        
+        <div class="content-section">
+            <div class="section-title">Authorized Inspection Services</div>
+            <div class="content-text">
+                Only licensed structural engineers, architects, or civil engineers may perform SB-721 inspections. All inspection reports must be signed and stamped by a licensed professional and include detailed findings, recommendations, and compliance status.
+            </div>
+        </div>
+        
+        <!-- Contact Information -->
+        <div class="contact-section">
+            <div class="contact-title">For Compliance Assistance</div>
+            <div class="contact-info">
+                <strong>Licensed Structural Engineers Available:</strong><br>
+                Phone: <strong>(805) 312-8508</strong><br>
+                Email: <strong>info@drbalcony.com</strong><br>
+                Response Time: <strong>24 hours</strong><br>
+                Services: <strong>SB-721 Inspections, Compliance Reports, Expert Consultation</strong>
+            </div>
+        </div>
+        
+        <div class="content-section">
+            <div class="section-title">Important Reminders</div>
+            <div class="content-text">
+                • Schedule your inspection at least 60 days before the deadline<br>
+                • Allow time for any necessary repairs or maintenance<br>
+                • Keep all inspection records and certifications on file<br>
+                • Plan for future compliance cycles (every 6 years)<br>
+                • Consider portfolio-wide compliance for multiple properties
+            </div>
+        </div>
+    </div>
+    
+    <!-- Signature Section -->
+    <div class="signature-section">
+        <div class="signature-line"></div>
+        <div class="signature-label">Licensed Structural Engineer</div>
+        <div class="signature-label">California License #SE-XXXXX</div>
+    </div>
+    
+    <!-- Official Footer -->
+    <div class="official-footer">
+        <div class="footer-text">
+            This notice is issued pursuant to California Senate Bill 721 and related regulations.<br>
+            For questions regarding compliance requirements, contact your local building department.
+        </div>
+        
+        <div class="disclaimer">
+            <strong>DISCLAIMER:</strong> This document is a marketing communication from Dr. Balcony, a licensed structural engineering firm providing SB-721 inspection services. This is not an official government document, but rather an informational notice designed to help property owners understand SB-721 requirements. Dr. Balcony is not affiliated with the State of California or any government agency. For official information regarding SB-721, please consult the California Building Standards Commission or your local building department. Dr. Balcony is a private company providing professional engineering services and is not a government entity. All inspection services are provided by licensed professionals in accordance with California state requirements.
+        </div>
+    </div>
+</div>
+
+<script>
+// Add some interactivity to the checklist
+document.querySelectorAll('.checklist-item input[type="checkbox"]').forEach(checkbox => {
+    checkbox.addEventListener('change', function() {
+        if (this.checked) {
+            this.parentElement.style.textDecoration = 'line-through';
+            this.parentElement.style.color = '#666';
+        } else {
+            this.parentElement.style.textDecoration = 'none';
+            this.parentElement.style.color = '#000';
+        }
+    });
+});
+
+// Add print functionality
+function printDocument() {
+    window.print();
+}
+
+// Add some subtle animations
+document.addEventListener('DOMContentLoaded', function() {
+    // Add a subtle pulse to the warning box
+    const warningBox = document.querySelector('.warning-box');
+    if (warningBox) {
+        setInterval(() => {
+            warningBox.style.transform = 'scale(1.02)';
+            setTimeout(() => {
+                warningBox.style.transform = 'scale(1)';
+            }, 200);
+        }, 3000);
+    }
+});
+</script>
+
+</body>
+</html>
