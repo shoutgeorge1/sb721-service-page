@@ -17,9 +17,9 @@ Made the changes you requested and coded up two variations:
 Both are fully responsive with proper legal disclaimers. The government-style one would work great as an email template.
 
 **Links:**
-- Original (updated): https://sb721-service-page.vercel.app/index.html
-- High-urgency: https://sb721-service-page.vercel.app/variation-2.html
-- Government-style: https://sb721-service-page.vercel.app/variation-5.html
+- Original (updated): https://sb721-service-page-jw7vqk5fa-shoutgeorge1s-projects.vercel.app/index.html
+- High-urgency: https://sb721-service-page-jw7vqk5fa-shoutgeorge1s-projects.vercel.app/variation-2.html
+- Government-style: https://sb721-service-page-jw7vqk5fa-shoutgeorge1s-projects.vercel.app/variation-5.html
 
 Perfect for email campaigns or social media ads.
 
