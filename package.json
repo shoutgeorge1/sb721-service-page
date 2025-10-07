@@ -1,0 +1,13 @@
+{
+  "name": "sb721-service-page",
+  "version": "1.0.0",
+  "description": "SB-721 Landing Page Variations",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'",
+    "start": "echo 'Static site - no start needed'"
+  },
+  "keywords": ["sb721", "balcony", "inspection", "california"],
+  "author": "Dr. Balcony",
+  "license": "MIT"
+}
